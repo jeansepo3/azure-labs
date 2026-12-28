@@ -18,10 +18,10 @@
 | --- | --- | --- | --- |
 | 01 | [Static Website](lab-01-webpage) | Website hosted on Azure Blob Storage | Storage accounts, static hosting |
 | 02 | [Two Tier App](lab-02-2tierapp) | Web + database VMs in segmented subnets | VNets, subnets, NSGs, SSH keys |
-| 03 | [Modernize to PaaS](lab03-modernize-to-sql_paas) | Replaced the database VM with Azure SQL and Key Vault | Azure SQL, Key Vault, managed identity, RBAC |
-| 04 | [Infrastructure as Code](lab04-iac-terraform) | Network deployed and torn down with Terraform | Terraform, plan/apply/destroy, state |
-| 05 | [Governance](lab-05-governance_&_hardening) | Policy, RBAC and budget guardrails, each tested | Azure Policy, RBAC, Cost Management |
-| 06 | [AWS → Azure Migration](lab06) | Both clouds in Terraform + Azure Migrate appliance | Multi cloud, IAM, Azure Migrate, troubleshooting |
+| 03 | [Modernize to PaaS](lab-03-modernize-to-sql-paas) | Replaced the database VM with Azure SQL and Key Vault | Azure SQL, Key Vault, managed identity, RBAC |
+| 04 | [Infrastructure as Code](lab-04-iac-terraform) | Network deployed and torn down with Terraform | Terraform, plan/apply/destroy, state |
+| 05 | [Governance](lab-05-governance-hardening) | Policy, RBAC and budget guardrails, each tested | Azure Policy, RBAC, Cost Management |
+| 06 | [AWS → Azure Migration](lab-06-aws-to-azure-migration) | Both clouds in Terraform + Azure Migrate appliance | Multi cloud, IAM, Azure Migrate, troubleshooting |
 
 ## 🗺️ The progression
 ```

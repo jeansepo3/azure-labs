@@ -25,8 +25,9 @@
 
 ## 🗺️ The progression
 ```
-Portal basics ──▶ Networking ──▶ PaaS + security ──▶ Infrastructure as Code ──▶ Governance ──▶ Multi cloud migration
-   Lab 01          Lab 02           Lab 03                 Lab 04                 Lab 05             Lab 06
+01 Portal basics ──▶ 02 Networking ──▶ 03 PaaS + security
+                                              │
+06 Multi cloud ◀── 05 Governance ◀── 04 Infrastructure as Code
 ```
 
 ## 📁 Each lab includes
